@@ -57,7 +57,7 @@ const About: React.FC = () => {
           </div>
           <div className="relative">
             <img
-              src="https://www.integer.lv/our_story2.png"
+              src="/images/our_story2.png"
               className="rounded-lg shadow-xl object-cover h-[400px] w-full"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-blue-900/30 to-transparent rounded-lg"></div>

@@ -14,7 +14,7 @@ const CaseStudies: React.FC = () => {
         'Reduction in manual data entry errors by integrating task data directly with Microsoft Dynamics ERP',
         'Accelerated decision-making, with immediate access to updated task statuses and production metrics'
       ],
-      image: 'https://www.integer.lv/manufacturing_client.png',
+      image: '/images/manufacturing_client.png',
     },
     {
       title: 'Enterprise-Wide IT Outsourcing',
@@ -27,7 +27,7 @@ const CaseStudies: React.FC = () => {
         'Enhanced customer satisfaction scores due to more reliable sales and service systems',
         'Streamlined onboarding for new employees with standardized IT processes',
       ],
-      image: 'https://www.integer.lv/dilership_client.png',
+      image: '/images/dilership_client.png',
     },
     {
       title: 'IT Infrastructure Optimization',
@@ -40,7 +40,7 @@ const CaseStudies: React.FC = () => {
         'Enhanced cybersecurity posture, achieving full compliance with industry standards',
         'Reduced downtime by implementing high-availability and disaster recovery solutions',
       ],
-      image: 'https://www.integer.lv/carparts_client.png',
+      image: '/images/carparts_client.png',
     },
   ];
 
