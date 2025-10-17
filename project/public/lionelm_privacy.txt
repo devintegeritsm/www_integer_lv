@@ -1,0 +1,66 @@
+## Privacy Policy for LionelM application
+
+### Introduction
+
+Integer ITSM, the developer of the LionelM app, respects your privacy and is committed to protecting your personal information. This Privacy Policy outlines how we collect, use, disclose, and protect your information when you use the LionelM app.
+
+### Information We Collect
+
+1. **Personal Information:**
+   * Username
+   * Password
+   * Email address
+
+2. **Usage Data:**
+   * Information about your use of the app, such as the features you use, the time spent using the app, and the pages you visit.
+
+3. **Device Information:**
+   * Information about your device, such as the type of device, operating system, and device identifier.
+
+4. **Reservation Data:**
+   * Information about your reservations for working spots at the manufacturing facility, including the date, time, and location of the reservation.
+
+### How We Use Your Information
+
+We use your information for the following purposes:
+
+* To provide and maintain the LionelM app
+* To create your account
+* To manage your reservations
+* To communicate with you about the app, including providing updates and support
+* To analyze app usage and improve the app's functionality
+* To prevent fraud and abuse
+* To comply with legal obligations
+
+### Information Sharing
+
+We do not share your personal information with third parties, except as follows:
+
+* **Service Providers:** We may share your information with trusted third-party service providers who assist us in operating the app or conducting our business, so long as those third parties agree to keep this information confidential.
+* **Legal Requirements:** We may disclose your information if required to do so by law or in response to a valid legal request.
+
+### Data Security
+
+We implement appropriate technical and organizational measures to protect your personal information from unauthorized access, use, disclosure, alteration, and destruction. However, no method of transmission over the internet or electronic storage is completely secure. Therefore, we cannot guarantee absolute security.
+
+### Your Rights
+
+You have the right to access, correct, or delete your personal information. You can also request to restrict or object to the processing of your personal information. To exercise these rights, please contact us at [email protected]
+
+### Children's Privacy
+
+The LionelM app is not intended for children under the age of [insert age]. We do not knowingly collect personal information from children.
+
+### Data Retention
+
+We retain your personal information for as long as necessary to fulfill the purposes outlined in this Privacy Policy, unless a longer retention period is required or permitted by law.
+Upon your request to delete your account, we will delete your personal information within a reasonable timeframe. However, please note that some information may be retained for a period of up to 90 days for legal, security, and operational purposes.   
+
+### Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
+
+### Contact Us
+
+If you have any questions about this Privacy Policy, please contact us at [software@integer.lv]
+
