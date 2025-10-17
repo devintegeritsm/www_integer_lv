@@ -1,13 +1,10 @@
 {
   "buildCommand": "cd project && npm install && npm run build",
   "outputDirectory": "project/dist",
-  "routes": [
+  "rewrites": [
     {
-      "handle": "filesystem"
-    },
-    {
-      "src": "/(.*)",
-      "dest": "/index.html"
+      "source": "/:path*",
+      "destination": "/index.html"
     }
   ],
   "headers": [
